@@ -1,0 +1,16 @@
+{
+    "private": true,
+    "name": "@wolfgang-demeter/flarum-ext-amazon-product-api",
+    "dependencies": {
+        "flarum-webpack-config": "^3.0.0",
+        "webpack": "^5.104.1",
+        "webpack-cli": "^6.0.0"
+    },
+    "devDependencies": {
+        "flarum-tsconfig": "^2.0.0"
+    },
+    "scripts": {
+        "dev": "webpack --mode development --watch",
+        "build": "webpack --mode production"
+    }
+}
